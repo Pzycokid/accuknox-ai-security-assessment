@@ -136,10 +136,10 @@ Comparing a query against millions of vectors one by one (brute force) is too sl
 - Knowledge base: about 2 million chunks from threat-intel reports, CVE advisories, internal runbooks and 5 years of past incident tickets. It grows by about 10k chunks a day.
 - Analysts ask natural-language questions: "have we seen this TTP before?", "what's the runbook for a Kubernetes pod running a crypto-miner?"
 - **Constraints:**
-  1. Incident data is sensitive, so it must be **self-hosted** (on-prem or our own cloud VPC); no SaaS.
-  2. Queries must **filter by metadata**: customer/tenant, severity, product, date, and the analyst's clearance.
-  3. **Exact identifiers** (CVE IDs, hashes, IPs) must match, not just "similar meaning", so we need **hybrid search**.
-  4. Latency under about 100 ms for retrieval; a small team to operate it.
+    1. Incident data is sensitive, so it must be **self-hosted** (on-prem or our own cloud VPC); no SaaS.
+    2. Queries must **filter by metadata**: customer/tenant, severity, product, date, and the analyst's clearance.
+    3. **Exact identifiers** (CVE IDs, hashes, IPs) must match, not just "similar meaning", so we need **hybrid search**.
+    4. Latency under about 100 ms for retrieval; a small team to operate it.
 
 **Options compared**
 
