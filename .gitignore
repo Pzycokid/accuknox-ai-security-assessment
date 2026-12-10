@@ -1,0 +1,9 @@
+# generated at runtime
+*.db
+*.rejected.csv
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+# local-only build files
+_build/

@@ -1,0 +1,12 @@
+[
+  {"id": 1,  "name": "Aarav",   "scores": {"maths": 78, "science": 85, "english": 72}},
+  {"id": 2,  "name": "Diya",    "scores": {"maths": 92, "science": 88, "english": 95}},
+  {"id": 3,  "name": "Kabir",   "scores": {"maths": 65, "science": 70, "english": 58}},
+  {"id": 4,  "name": "Ananya",  "scores": {"maths": 88, "science": 91, "english": 84}},
+  {"id": 5,  "name": "Rohan",   "scores": {"maths": 54, "science": 61, "english": 67}},
+  {"id": 6,  "name": "Meera",   "scores": {"maths": 81, "science": 76, "english": 90}},
+  {"id": 7,  "name": "Vikram",  "scores": {"maths": 97, "science": 94, "english": 79}},
+  {"id": 8,  "name": "Sneha",   "scores": {"maths": 73, "science": 68, "english": 81}},
+  {"id": 9,  "name": "Arjun",   "scores": {"maths": 45, "science": 52, "english": 60}},
+  {"id": 10, "name": "Isha",    "scores": {"maths": 86, "science": 83, "english": 88}}
+]
